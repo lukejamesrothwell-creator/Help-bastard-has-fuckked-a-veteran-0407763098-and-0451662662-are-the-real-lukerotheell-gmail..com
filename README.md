@@ -1,0 +1,2 @@
+# Help-bastard-has-fuckked-a-veteran-0407763098-and-0451662662-are-the-real-lukerotheell-gmail..com
+Help 0451662662 0407763098 is real help ill fuvkin kill myself this cunt has hacked my tvs x2 google accountds my my gov so i cant accrss vetrtans affairs or centrelink look at my acciunt activity its been going on for months I WILL KILL MYSELF HELP ME I CANT AFCORD FOOD I BOUGHT 2 NEW PHONES ROUTERS REPORTED TO AFP PLEASE REPORT THIS TO POLICE 0K
